@@ -1050,21 +1050,21 @@ export default function HomePage() {
     <div className="h-1.5 w-full bg-gradient-to-r from-emergencyRed via-brandBlue to-emerald-400"></div>
 
     {/* Fixed Header & Navigation */}
-    <header className="fixed top-0 left-0 right-0 z-50 transition-all duration-300 border-b border-white/10 py-5 bg-[#050B14]/95 backdrop-blur-md" id="mainHeader">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-12 flex items-center justify-between gap-2">
+    <header className="fixed top-0 left-0 right-0 z-50 transition-all duration-300 border-b border-white/10 py-2 bg-[#050B14]/95 backdrop-blur-md" id="mainHeader">
+        <div className="max-w-7xl mx-auto pl-2 sm:pl-3 md:pl-4 pr-4 sm:pr-6 md:pr-12 flex items-center justify-between gap-2">
             <a className="flex items-center group shrink-0" href="#page-landing">
-                <div className="h-9 sm:h-10 flex items-center transition-transform duration-300 group-hover:scale-105">
+                <div className="h-10 sm:h-17 flex items-center transition-transform duration-300 group-hover:scale-105">
                     <img src="/images/logo.png" alt="EMSTRAP" className="h-full w-auto object-contain" />
                 </div>
             </a>
-            
+            {/* #050B14 */}
             <div className="flex items-center space-x-3 sm:space-x-6 lg:space-x-8">
                 <nav className="hidden md:flex items-center space-x-6 lg:space-x-8">
-                    <a className="nav-link text-xs lg:text-sm font-semibold transition-colors duration-200 text-neutral-300 hover:text-white" href="#page-about" id="nav-about">About</a>
-                    <a className="nav-link text-xs lg:text-sm font-semibold transition-colors duration-200 text-neutral-300 hover:text-white" href="#page-services" id="nav-services">Services</a>
+                    <a className="nav-link text-xs lg:text-sm font-semibold transition-colors duration-200 !text-white hover:!text-brandBlue" href="#page-about" id="nav-about">About</a>
+                    <a className="nav-link text-xs lg:text-sm font-semibold transition-colors duration-200 !text-white hover:!text-brandBlue" href="#page-services" id="nav-services">Services</a>
                     {/* Solutions Dropdown */}
                     <div className="relative group py-2">
-                        <button className="nav-link flex items-center gap-1.5 text-xs lg:text-sm font-semibold transition-colors duration-200 text-neutral-300 hover:text-white">
+                        <button className="nav-link flex items-center gap-1.5 text-xs lg:text-sm font-semibold transition-colors duration-200 !text-white hover:!text-brandBlue">
                             <span>Solutions</span>
                             <i className="fa-solid fa-chevron-down text-[10px] text-neutral-400 group-hover:text-white transition-transform group-hover:rotate-180"></i>
                         </button>
@@ -1079,20 +1079,10 @@ export default function HomePage() {
                             <Link to="/police-departments" className="block px-4 py-2 text-xs font-medium text-slate-300 hover:bg-white/5 hover:text-brandBlue">Police Departments</Link>
                         </div>
                     </div>
-                    <Link to="/careers" className="nav-link text-xs lg:text-sm font-semibold transition-colors duration-200 text-neutral-300 hover:text-white" target="_blank" rel="noopener noreferrer" id="nav-careers">Careers</Link>
-                    <a className="nav-link text-xs lg:text-sm font-semibold transition-colors duration-200 text-neutral-300 hover:text-white" href="#page-contact" id="nav-contact">Contact</a>
+                    <Link to="/careers" className="nav-link text-xs lg:text-sm font-semibold transition-colors duration-200 !text-white hover:!text-brandBlue" target="_blank" rel="noopener noreferrer" id="nav-careers">Careers</Link>
+                    <a className="nav-link text-xs lg:text-sm font-semibold transition-colors duration-200 !text-white hover:!text-brandBlue" href="#page-contact" id="nav-contact">Contact</a>
                 </nav>
-                <div className="flex items-center gap-2 pl-3 border-l border-neutral-800">
-                    <a href="https://www.linkedin.com/company/emstrap/" target="_blank" rel="noopener noreferrer" className="w-8 h-8 rounded-lg bg-neutral-900 hover:bg-neutral-800 border border-neutral-800 flex items-center justify-center text-neutral-400 hover:text-white transition-all text-xs" title="LinkedIn" aria-label="Official EMSTRAP LinkedIn">
-                        <i className="fa-brands fa-linkedin-in"></i>
-                    </a>
-                    <a href="https://www.instagram.com/emstrap_official?stkn=bjN6eXU2cHc5cHJ4" target="_blank" rel="noopener noreferrer" className="w-8 h-8 rounded-lg bg-neutral-900 hover:bg-neutral-800 border border-neutral-800 flex items-center justify-center text-neutral-400 hover:text-white transition-all text-xs" title="Instagram" aria-label="Official EMSTRAP Instagram">
-                        <i className="fa-brands fa-instagram"></i>
-                    </a>
-                </div>
-                <button className="md:hidden text-white hover:text-brandBlue transition-colors p-2 text-xs font-bold tracking-wider focus:outline-none" id="mobileMenuBtn" aria-label="Toggle mobile navigation">
-                    <i className="fa-solid fa-bars text-lg"></i>
-                </button>
+               
             </div>
         </div>
 
@@ -1261,7 +1251,7 @@ export default function HomePage() {
     />
 
     {/* HERO CONTENT */}
-    <div className="relative z-10 w-full max-w-7xl mx-auto px-6 md:px-12">
+   <div className="relative z-10 w-full max-w-7xl mx-auto pl-3 sm:pl-4 md:pl-6 pr-6 md:pr-12">
 
         <div className="max-w-4xl mb-10 md:mb-12">
 
@@ -1270,10 +1260,12 @@ export default function HomePage() {
         Intelligent Emergency Response Ecosystem
     </span>
 </div>
-            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black font-display tracking-tight text-white leading-[1.05] mb-6">
-                When Every Second Matters,
+            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-6.9xl font-black font-display tracking-tight text-white leading-[1.05] mb-6">
+              When Every Second
+                <br/>
+                Matters,
                 <br />
-                Every Response Counts.
+              Every Response Counts.
             </h1>
 
             <p className="text-base sm:text-lg md:text-xl text-white/90 font-normal leading-relaxed max-w-3xl mb-9">
@@ -1328,13 +1320,14 @@ export default function HomePage() {
             <div className="relative z-10 max-w-7xl mx-auto px-6 md:px-12">
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
                     {/* Left Column */}
-                    <div className="lg:col-span-6 space-y-6">
+                    {/* Left Column */}
+<div className="lg:col-span-6 space-y-6 lg:-mt-8">
                         <div className="flex items-center gap-2">
                             <span className="w-6 h-[2px] bg-slate-900"></span>
                             <span className="text-xs font-mono font-bold uppercase tracking-widest text-slate-500">ABOUT</span>
                         </div>
                         <h2 className="text-3xl sm:text-4xl md:text-5xl font-black font-display text-slate-900 tracking-tight leading-[1.12]">
-                            Modernising emergency response through technology.
+                            Transforming emergency response through technology.
                         </h2>
                         <p className="text-sm sm:text-base text-slate-600 font-normal leading-relaxed">
                             Emergency situations demand speed, coordination, and accurate decision-making. EMSTRAP is building a unified emergency response ecosystem designed to connect citizens, responders, hospitals, and authorities through intelligent technology.
@@ -1351,7 +1344,7 @@ export default function HomePage() {
                     </div>
 
                     {/* Right Column: Mission & Vision Cards */}
-                    <div className="lg:col-span-6 space-y-6">
+                    <div className="lg:col-span-6 space-y-13">
                         <div className="p-8 rounded-2xl bg-slate-50 border border-slate-200 shadow-sm transition-all hover:shadow-md hover:border-slate-300">
                             <h3 className="text-xl font-bold font-display text-slate-900 mb-2">Our Mission</h3>
                             <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
@@ -1980,13 +1973,15 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10">
             {/* Brand Column */}
             <div className="lg:col-span-3">
-                <div className="flex items-center space-x-3 mb-6">
-                    <div className="w-15 h-15 rounded-lg bg-white/5 p-0.5 flex items-center justify-center">
-                        <img src="/images/logo1.jpeg" alt="EMSTRAP Logo" className="max-w-full max-h-full object-contain" />
-                    </div>
-                    <span className="text-xl font-bold font-display tracking-wider text-white">EMSTRAP Pvt Ltd</span>
-                </div>
-                <p className="text-xs text-slate-400 leading-relaxed mb-6 font-light">
+    <div className="flex items-center space-x-3 mb-6">
+        <img 
+            src="/images/logo1.jpeg" 
+            alt="EMSTRAP Logo" 
+            className="h-14 w-auto object-contain" 
+        />
+        <span className="text-xl font-bold font-display tracking-wider text-white">EMSTRAP Pvt Ltd</span>
+    </div>
+                <p className="text-xs /90 leading-relaxed mb-6 font-light">
                     Transforming emergency response through smart technology and real-time coordination. Saving lives, one second at a time.
                 </p>
                 <div className="flex items-center space-x-3 mb-6">
@@ -2002,7 +1997,7 @@ export default function HomePage() {
             {/* Quick Links Column */}
             <div className="lg:col-span-2">
                 <h4 className="text-xs font-bold font-display uppercase tracking-widest text-white mb-5">Quick Links</h4>
-                <ul className="space-y-2.5 text-sm text-gray-400 font-light">
+                <ul className="space-y-2.5 text-sm text-white/90 font-light">
                     <li><a className="hover:text-brandBlue transition-all" href="#page-about">About</a></li>
                     <li><a className="hover:text-brandBlue transition-all" href="#page-services">Services</a></li>
                     <li><Link to="/careers" className="hover:text-brandBlue transition-all" target="_blank" rel="noopener noreferrer">Careers</Link></li>
@@ -2013,7 +2008,7 @@ export default function HomePage() {
             {/* Solutions Column */}
             <div className="lg:col-span-2">
                 <h4 className="text-xs font-bold font-display uppercase tracking-widest text-white mb-5">Solutions</h4>
-                <ul className="space-y-2 text-xs text-gray-400 font-light">
+                <ul className="space-y-2 text-xs text-white/90 font-light">
                     <li><Link to="/corporate-companies" className="hover:text-brandBlue transition-all">Corporate Companies</Link></li>
                     <li><Link to="/hospitals-and-clinics" className="hover:text-brandBlue transition-all">Hospitals & Clinics</Link></li>
                     <li><Link to="/educational-campuses" className="hover:text-brandBlue transition-all">Educational Campuses</Link></li>
@@ -2027,15 +2022,15 @@ export default function HomePage() {
 
             {/* Contact Details Column */}
             <div className="lg:col-span-2">
-                <h4 className="text-xs font-bold font-display uppercase tracking-widest text-white mb-5">Contact Details</h4>
-                <ul className="space-y-4 text-sm text-gray-400 font-light">
+                <h4 className="text-xs font-bold font-display uppercase tracking-widest text-white/90 mb-5">Contact Details</h4>
+                <ul className="space-y-4 text-sm text-white/90 font-light">
                     <li className="flex flex-col">
-                        <span className="text-[10px] uppercase tracking-wider text-slate-500 font-mono">Email Address</span>
-                        <a href="mailto:contact@emstrap.com" className="hover:text-brandBlue transition-all text-white font-medium mt-0.5">contact@emstrap.com</a>
+                        <span className="text-[10px] uppercase tracking-wider text-white font-mono ">Email Address</span>
+                        <a href="mailto:contact@emstrap.com" className="hover:text-brandBlue transition-all text-white/90 font-medium mt-0.5">contact@emstrap.com</a>
                     </li>
                     <li className="flex flex-col">
-                        <span className="text-[10px] uppercase tracking-wider text-slate-500 font-mono">Phone Number</span>
-                        <a href="tel:9880882476" className="hover:text-brandBlue transition-all text-white font-medium mt-0.5">+91 9880882476</a>
+                        <span className="text-[10px] uppercase tracking-wider text-white font-mono">Phone Number</span>
+                        <a href="tel:9880882476" className="hover:text-brandBlue transition-all text-white/90 font-medium mt-0.5">+91 9880882476</a>
                     </li>
                 </ul>
             </div>
@@ -2044,7 +2039,7 @@ export default function HomePage() {
             <div className="lg:col-span-3 space-y-6">
                 <div>
                     <h4 className="text-xs font-bold font-display uppercase tracking-widest text-white mb-4">Legal</h4>
-                    <ul className="flex flex-wrap gap-4 text-xs text-gray-400 font-light">
+                    <ul className="flex flex-wrap gap-4 text-xs text-white/90 font-light">
                         <li><a className="hover:text-brandBlue transition-all" href="/privacy-policy.pdf" target="_blank" rel="noopener noreferrer">Privacy Policy</a></li>
                         <li><span className="text-slate-600">&bull;</span></li>
                         <li><a className="hover:text-brandBlue transition-all cursor-pointer" href="#legal-terms" onClick={(e) => { e.preventDefault(); showEmstrapAlert("EMSTRAP Terms & Conditions govern platform access, emergency dispatch coordination, and enterprise SLAs. For enterprise agreement terms, contact contact@emstrap.com."); }}>Terms &amp; Conditions</a></li>
@@ -2056,21 +2051,21 @@ export default function HomePage() {
                     <h4 className="text-xs font-bold font-mono uppercase tracking-widest text-brandBlue">CORPORATE MATERIALS</h4>
                     <ul className="space-y-2.5 text-xs text-slate-400">
                         <li>
-                            <a href="/company-profile.pdf" download className="hover:text-brandBlue text-slate-300 hover:text-white transition-all inline-flex items-center gap-2">
+                            <a href="/company-profile.pdf" download className="hover:text-brandBlue text-white/90 hover:text-blue transition-all inline-flex items-center gap-2">
                                 <i className="fa-solid fa-download text-brandBlue text-xs"></i>
                                 <span>Company Profile</span>
 
                             </a>
                         </li>
                         <li>
-                            <a href="/product-brochure.pdf" download className="hover:text-brandBlue text-slate-300 hover:text-white transition-all inline-flex items-center gap-2">
+                            <a href="/product-brochure.pdf" download className="hover:text-brandBlue text-white/90 hover:text-blue transition-all inline-flex items-center gap-2">
                                 <i className="fa-solid fa-download text-brandBlue text-xs"></i>
                                 <span>Service Profile</span>
 
                             </a>
                         </li>
                         <li>
-                            <a href="/government-proposal.pdf" download className="hover:text-brandBlue text-slate-300 hover:text-white transition-all inline-flex items-center gap-2">
+                            <a href="/government-proposal.pdf" download className="hover:text-brandBlue text-white/90 hover:text-blue transition-all inline-flex items-center gap-2">
                                 <i className="fa-solid fa-download text-brandBlue text-xs"></i>
                                 <span>Investors &amp; Government Stack</span>
 
@@ -2082,7 +2077,7 @@ export default function HomePage() {
         </div>
         <div className="max-w-7xl mx-auto border-t border-white/5 mt-12 pt-6 flex flex-col md:flex-row items-center justify-between text-xs text-gray-500">
             <span className="uppercase tracking-wider">&copy; 2026 EMSTRAP Pvt Ltd. All rights reserved.</span>
-            <a href="#page-landing" className="mt-4 md:mt-0 font-bold font-display tracking-wider text-brandBlue hover:text-white transition-all">EMSTRAP</a>
+            <a href="#page-landing" className="mt-4 md:mt-0 font-bold font-display tracking-wider text-brandBlue hover:text-white transition-all">Return to Top </a>
         </div>
     </footer>
 
